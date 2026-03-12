@@ -38,7 +38,7 @@ async function addSong(req, res) {
 async function uploadSong(req ,res){
   const {mood} = req.query
 
-  const song = await songModel.findOne({
+  const song = await songModel.find({
     mood
   })
 
