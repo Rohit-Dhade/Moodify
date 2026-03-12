@@ -35,10 +35,6 @@ export const useAuth = () => {
     setLoading(false);
   }
 
-  useEffect(() => {
-    handlegetme();
-  }, []);
-
   return {
     user,
     loading,

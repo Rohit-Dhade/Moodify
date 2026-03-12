@@ -3,13 +3,14 @@ import { createBrowserRouter } from "react-router";
 import Register from "./Features/Auth/pages/Register";
 import Login from "./Features/Auth/pages/Login";
 import Protected from "./Features/Auth/components/Protected";
+import Home from "./Features/Home/pages/Home";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: (
       <Protected>
-        <div>Home</div>
+        <Home/>
       </Protected>
     ),
   },
